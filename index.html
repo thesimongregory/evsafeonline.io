@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EVSAFE Engineering Services | EV charging for Filipino homes and businesses</title>
+<meta name="description" content="EVSAFE supplies, installs, tests and maintains EV chargers for homes, businesses and dealerships across the Philippines.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#122966;--deep:#0b1c4a;--green:#15803d;--blue:#1a56db;--mist:#f2f7fb;--ink:#1d2433;--line:#dbe4ee}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:"Source Sans 3",system-ui,sans-serif;color:var(--ink);line-height:1.6;font-size:17px;background:#fff}
+h1,h2,h3{font-family:Raleway,system-ui,sans-serif;color:var(--navy);line-height:1.15}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.btn{display:inline-block;background:var(--green);color:#fff;font:800 16px Raleway,sans-serif;padding:14px 26px;border:0;cursor:pointer;text-decoration:none}
+.btn:hover{background:#116a32}
+.btn.ghost{background:transparent;border:2px solid #fff}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+/* top bar */
+.top{background:#fff;border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.top img{height:64px;width:auto}
+.top .info{display:flex;align-items:center;gap:24px;font-size:15px}
+.top .phone{font:800 20px Raleway,sans-serif;color:var(--navy);text-decoration:none}
+nav a{text-decoration:none;font-weight:600;margin-left:18px;color:var(--navy)}
+nav a:hover{color:var(--green)}
+/* hero */
+.hero{position:relative;background:var(--deep);color:#fff;overflow:hidden;padding:56px 0}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(112deg,transparent 52%,rgba(21,128,61,.85) 52.2%,rgba(21,128,61,.85) 55%,transparent 55.2%,transparent 58%,rgba(26,86,219,.55) 58.2%,rgba(26,86,219,.55) 59.5%,transparent 59.7%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{color:#fff;font-size:clamp(34px,5vw,56px);font-weight:800;margin-bottom:18px}
+.hero p{font-size:19px;max-width:520px;margin-bottom:26px;color:#dbe6ff}
+.hero .acts{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:30px}
+.hero .shot{background:#fff;padding:8px;max-width:420px}
+.card{background:#fff;color:var(--ink);padding:28px;border-top:6px solid var(--green)}
+.card h2{font-size:24px;margin-bottom:16px}
+label{display:block;font-weight:600;font-size:15px;margin-bottom:12px}
+input,select,textarea{width:100%;font:inherit;padding:11px 12px;border:1px solid #b8c4d4;background:#fff;margin-top:4px;border-radius:0}
+.card .btn{width:100%;margin-top:6px}
+.note{font-size:14px;color:#5b6678;margin-top:10px}
+/* sections */
+section{padding:72px 0}
+.head{max-width:640px;margin-bottom:40px}
+.head.c{margin-left:auto;margin-right:auto;text-align:center}
+.head h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:12px}
+.head p{color:#4a5568}
+.trust{background:var(--navy);color:#fff;padding:22px 0}
+.trust .wrap{display:flex;justify-content:space-around;gap:16px;flex-wrap:wrap;font:800 19px Raleway,sans-serif}
+.trust span{display:flex;align-items:center;gap:10px}
+.trust img{width:28px;filter:brightness(0) invert(1)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 32px}
+.svc{display:flex;gap:18px}
+.dot{flex:none;width:68px;height:68px;border-radius:50%;background:var(--navy);display:grid;place-items:center}
+.dot img{width:32px;filter:brightness(0) invert(1)}
+.dot.g{background:var(--green)}
+.svc h3{font-size:20px;margin-bottom:6px}
+.svc p{font-size:16px;color:#4a5568}
+.dark{background:var(--deep);color:#fff}
+.dark h2,.dark h3{color:#fff}
+.dark .head p{color:#b9c8ee}
+.prods{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.prod{background:#fff;color:var(--ink)}
+.prod img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#f2f7fb}
+.prod div{padding:16px}
+.prod h3{color:var(--navy);font-size:18px;margin-bottom:4px}
+.prod p{font-size:15px;color:#4a5568}
+.plugs{margin-top:32px;background:#fff;padding:14px;max-width:560px}
+.plugs-h{margin-top:32px;font:800 20px Raleway,sans-serif}
+.serve{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.serve div{background:var(--mist);padding:26px;text-align:center;border-bottom:4px solid var(--green)}
+.serve img{width:40px;margin:0 auto 12px}
+.serve h3{font-size:18px;margin-bottom:6px}
+.serve p{font-size:15px;color:#4a5568}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.about p{margin-bottom:14px}
+.mv{display:grid;gap:16px}
+.mv div{border-left:5px solid var(--green);background:var(--mist);padding:18px 20px}
+.mv h3{font-size:19px;display:flex;align-items:center;gap:10px;margin-bottom:4px}
+.mv img{width:24px}
+.vals{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;font-size:16px}
+.vals li::before{content:"✓ ";color:var(--green);font-weight:800}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;counter-reset:s}
+.steps li{list-style:none;background:#fff;padding:22px 18px;border-top:4px solid var(--green);counter-increment:s}
+.steps li::before{content:counter(s);display:block;font:800 30px Raleway,sans-serif;color:var(--green);margin-bottom:6px}
+.steps h3{font-size:18px;margin-bottom:6px}
+.steps p{font-size:15px;color:#4a5568}
+.call{position:relative;color:#fff;text-align:center;background:linear-gradient(rgba(11,28,74,.88),rgba(11,28,74,.88)),url(assets/images/hero-charging-station.png) center/cover}
+.call h2{color:#fff;font-size:clamp(28px,4vw,42px);margin-bottom:10px}
+.call p{color:#dbe6ff;margin-bottom:20px}
+.call .phone{display:block;font:800 clamp(30px,6vw,56px) Raleway,sans-serif;color:#fff;text-decoration:none;margin-bottom:22px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.contact ul{list-style:none;padding:0}
+.contact li{display:flex;gap:14px;align-items:flex-start;margin-bottom:18px;color:#e6edff}
+.contact li img{width:24px;filter:brightness(0) invert(1);margin-top:3px}
+.contact .card{border-top-color:var(--green)}
+.fill{background:#fff6cc;color:#5a4700;padding:0 4px}
+.accr{background:var(--mist);border-bottom:1px solid var(--line)}.accr .wrap{display:flex;gap:14px;align-items:center;padding-top:18px;padding-bottom:18px}.accr img{width:34px;flex:none}.accr p{font-size:16px}
+.contact a{color:#fff}
+.call .btn{margin:0 6px 8px}
+.fab{position:fixed;right:16px;bottom:16px;z-index:20;background:var(--blue);color:#fff;font:800 15px Raleway,sans-serif;padding:12px 18px;border-radius:30px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.fab:hover{background:#1747b8}
+footer{background:#08143a;color:#b9c8ee;padding:26px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:900px){
+.hero .wrap,.about,.contact{grid-template-columns:1fr}
+.grid3,.prods,.serve{grid-template-columns:1fr 1fr}
+.steps{grid-template-columns:1fr 1fr}
+.top .addr{display:none}
+}
+@media(max-width:560px){
+.grid3,.prods,.serve,.steps,.vals{grid-template-columns:1fr}
+nav{display:none}
+section{padding:52px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top">
+ <div class="wrap">
+  <a href="#top"><img src="assets/images/logo.png" alt="EVSAFE Engineering Services"></a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#products">Products</a><a href="#how">How it works</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <div class="info"><span class="addr">Imus, Cavite · Angat, Bulacan</span><a class="phone" href="tel:+639761517918">0976 151 7918</a></div>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <div class="wrap">
+  <div>
+   <h1>Charged with innovation. Engineered for safety.</h1>
+   <p>We supply, install, test and maintain EV chargers for Filipino homes, businesses and dealerships, from the first site visit to long-term support.</p>
+   <div class="acts"><a class="btn" href="#contact">Request a quote</a><a class="btn ghost" href="#products">See our chargers</a></div>
+   <img class="shot" src="assets/images/products-trio.png" alt="EVSAFE portable, wall-mounted and pedestal EV chargers" width="497" height="337">
+  </div>
+  <form class="card" id="heroForm" aria-labelledby="hf">
+   <h2 id="hf">Get a free quote</h2>
+   <label>Your name<input name="name" required autocomplete="name"></label>
+   <label>Mobile number<input name="phone" type="tel" required autocomplete="tel"></label>
+   <label>What do you need?
+    <select name="need" required>
+     <option value="">Choose one</option>
+     <option>Home charger</option>
+     <option>Business or commercial charging</option>
+     <option>Dealership partnership</option>
+     <option>Maintenance or technical support</option>
+     <option>Painting, waterproofing or coating</option>
+    </select></label>
+   <label>City or area<input name="city" autocomplete="address-level2"></label>
+   <button class="btn" type="submit">Send my request</button>
+   <p class="note">We reply with advice and a quotation for your site.</p>
+  </form>
+ </div>
+</div>
+
+<div class="trust"><div class="wrap">
+ <span><img src="assets/icons/navy/safe.svg" alt="">Safe solutions</span>
+ <span><img src="assets/icons/navy/reliable.svg" alt="">Reliable performance</span>
+ <span><img src="assets/icons/navy/affordable.svg" alt="">Affordable for everyone</span>
+</div></div>
+
+<div class="accr"><div class="wrap"><img src="assets/icons/green/testing.svg" alt=""><p><strong>DOE-accredited EV charging provider.</strong> EVSAFE is accredited by the Department of Energy as an EVCS Provider, both Service and Supplier, at National Accreditation Level.</p></div></div>
+
+<section id="services"><div class="wrap">
+ <div class="head c"><h2>Complete support for safer EV charging</h2><p>One team for the charger, the electrical work, and the care that keeps it running.</p></div>
+ <div class="grid3">
+  <div class="svc"><div class="dot"><img src="assets/icons/navy/ev-charging.svg" alt=""></div><div><h3>EV charging solutions</h3><p>End-to-end charging for homes, businesses and automotive partners, including supply of residential and commercial chargers.</p></div></div>
+  <div class="svc"><div class="dot"><img src="assets/icons/navy/site-assessment.svg" alt=""></div><div><h3>Site assessment and electrical design</h3><p>Thorough site evaluation, system sizing and a custom electrical design for a safe, efficient installation.</p></div></div>
+  <div class="svc"><div class="dot"><img src="assets/icons/navy/support.svg" alt=""></div><div><h3>Technical and after-sales support</h3><p>Consultation, diagnostics, repairs, software updates and customer assistance whenever you need it.</p></div></div>
+  <div class="svc"><div class="dot"><img src="assets/icons/navy/maintenance.svg" alt=""></div><div><h3>Preventive maintenance and troubleshooting</h3><p>Regular maintenance and fast troubleshooting to keep your charging system running reliably.</p></div></div>
+  <div class="svc"><div class="dot"><img src="assets/icons/navy/testing.svg" alt=""></div><div><h3>Testing and commissioning</h3><p>Comprehensive testing and commissioning to confirm optimum performance and safety.</p></div></div>
+  <div class="svc"><div class="dot g"><img src="assets/icons/navy/coating.svg" alt=""></div><div><h3>Painting, waterproofing and protective coatings</h3><p>Roof, interior and exterior painting, waterproofing and durable protective coatings.</p></div></div>
+ </div>
+</div></section>
+
+<section id="products" class="dark"><div class="wrap">
+ <div class="head"><h2>Chargers for every need</h2><p>Four charger types, customized to your connector standard and site.</p></div>
+ <div class="prods">
+  <article class="prod"><img src="assets/images/product-portable-charger.png" alt="Portable EV charger" loading="lazy"><div><h3>Portable EV charger</h3><p>Charging convenience wherever you go. Portable, lightweight, and good for travel and emergencies.</p></div></article>
+  <article class="prod"><img src="assets/images/product-ac-home-charger.png" alt="AC home charger" loading="lazy"><div><h3>AC home charger</h3><p>Reliable, convenient home charging that is smart, safe and efficient.</p></div></article>
+  <article class="prod"><img src="assets/images/product-pedestal-ac-charger.png" alt="Pedestal AC charger" loading="lazy"><div><h3>Pedestal AC charger</h3><p>Durable and versatile for businesses and public areas, with flexible installation.</p></div></article>
+  <article class="prod"><img src="assets/images/product-dc-fast-charger.png" alt="DC fast charger" loading="lazy"><div><h3>DC fast charger</h3><p>High-speed charging for businesses and public areas, built for a faster tomorrow.</p></div></article>
+ </div>
+ <p class="plugs-h">Connector types we can customize</p>
+ <div class="plugs"><img src="assets/images/plug-standards.png" alt="AC: Type 1, Type 2, GB/T AC. DC fast charge: CHAdeMO, CCS1, CCS2, GB/T DC" loading="lazy"></div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="head c"><h2>Who we serve</h2></div>
+ <div class="serve">
+  <div><img src="assets/icons/green/home.svg" alt=""><h3>Homes</h3><p>EV owners and residential communities.</p></div>
+  <div><img src="assets/icons/green/building.svg" alt=""><h3>Businesses</h3><p>Commercial establishments and public areas.</p></div>
+  <div><img src="assets/icons/green/car.svg" alt=""><h3>Dealerships</h3><p>Automotive dealerships and partners.</p></div>
+  <div><img src="assets/icons/green/who-we-serve.svg" alt=""><h3>Communities</h3><p>Across the Philippines.</p></div>
+ </div>
+</div></section>
+
+<section id="how" style="background:var(--mist)"><div class="wrap">
+ <div class="head"><h2>How it works</h2><p>From first call to a working charger, in five steps.</p></div>
+ <ol class="steps" style="padding:0">
+  <li><h3>Consult</h3><p>Tell us about your vehicle, site and budget.</p></li>
+  <li><h3>Assess</h3><p>We inspect the site and size the electrical system.</p></li>
+  <li><h3>Install</h3><p>Professional installation by our engineers.</p></li>
+  <li><h3>Test</h3><p>Full testing and commissioning for safety.</p></li>
+  <li><h3>Support</h3><p>Maintenance, repairs and updates after handover.</p></li>
+ </ol>
+</div></section>
+
+<section id="about"><div class="wrap about">
+ <div>
+  <h2 style="font-size:clamp(28px,3.6vw,40px);margin-bottom:16px">Clean, affordable EV charging for every Filipino</h2>
+  <p>EVSAFE Engineering Services provides end-to-end EV charging and engineering solutions for Filipino homes, businesses and automotive partners.</p>
+  <p>We supply premium EV chargers, deliver expert technical and after-sales support, and offer engineering and coating services to keep electric mobility infrastructure safe, reliable and future-ready across the Philippines.</p>
+  <h3 style="margin:22px 0 10px">Our core values</h3>
+  <ul class="vals"><li>Integrity and responsible business</li><li>Safety and service quality</li><li>Sustainability and innovation</li><li>Continuous improvement</li><li>Dependable customer support</li></ul>
+ </div>
+ <div class="mv">
+  <div><h3><img src="assets/icons/green/mission.svg" alt="">Our mission</h3><p>To deliver innovative, cost-efficient EV charging products and engineering services, backed by quality workmanship and reliable technical support, helping Filipino families and businesses adopt cleaner mobility.</p></div>
+  <div><h3><img src="assets/icons/green/vision.svg" alt="">Our vision</h3><p>To be the Philippines' trusted partner in electric mobility through safe, affordable and intelligent EV solutions.</p></div>
+ </div>
+</div></section>
+
+<section class="call"><div class="wrap">
+ <h2>Talk to our team</h2>
+ <p>Product questions, installation, maintenance or a quotation for your project.</p>
+ <a class="phone" href="tel:+639761517918">0976 151 7918</a>
+ <a class="btn" href="#contact">Send us a message</a> <a class="btn ghost" href="https://m.me/EVSafeEngineeringServices" target="_blank" rel="noopener">Message us on Messenger</a>
+</div></section>
+
+<!-- Testimonials: add a section here once you have real customer quotes. -->
+
+<section id="contact" class="dark"><div class="wrap contact">
+ <div>
+  <h2 style="margin-bottom:12px">Let's build safer, smarter EV charging together</h2>
+  <p style="color:#b9c8ee;margin-bottom:26px">Reach out for product inquiries, installation, maintenance, engineering quotations and technical support. We serve homes, businesses and communities across the Philippines.</p>
+  <ul>
+   <li><img src="assets/icons/navy/coverage.svg" alt=""><span>Imus, Cavite and Angat, Bulacan</span></li>
+   <li><img src="assets/icons/navy/phone.svg" alt=""><a href="tel:+639761517918">0976 151 7918</a></li>
+   <li><img src="assets/icons/navy/email.svg" alt=""><a href="mailto:evsafeengineeringservices@gmail.com">evsafeengineeringservices@gmail.com</a></li>
+   <li><img src="assets/icons/navy/inquiries.svg" alt=""><a href="https://www.facebook.com/EVSafeEngineeringServices" target="_blank" rel="noopener">EV Safe Engineering Services on Facebook</a></li>
+  </ul>
+  <p style="color:#b9c8ee">Services available across the Philippines. Contact us to check availability in your area.</p>
+  <p style="margin-top:20px"><a class="btn" href="https://m.me/EVSafeEngineeringServices" target="_blank" rel="noopener" style="color:#fff">Message us on Messenger</a></p>
+ </div>
+ <form class="card" id="mainForm" aria-labelledby="mf">
+  <h2 id="mf">Send a message</h2>
+  <label>Name<input name="name" required autocomplete="name"></label>
+  <label>Mobile number<input name="phone" type="tel" required autocomplete="tel"></label>
+  <label>Email<input name="email" type="email" autocomplete="email"></label>
+  <label>How can we help?<textarea name="message" rows="4" required></textarea></label>
+  <button class="btn" type="submit">Send message</button>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 EVSAFE Engineering Services</span><span>Together, we build a cleaner and brighter Philippines.</span></div></footer>
+
+<script>
+// Set your real email here. Forms open the visitor's email app with the details filled in.
+// For automatic delivery, point the forms at a form service (e.g. Formspree) instead.
+var EMAIL = "evsafeengineeringservices@gmail.com";
+["heroForm","mainForm"].forEach(function(id){
+  document.getElementById(id).addEventListener("submit",function(e){
+    e.preventDefault();
+    var d=new FormData(e.target),body=[];
+    d.forEach(function(v,k){if(v)body.push(k+": "+v)});
+    location.href="mailto:"+EMAIL+"?subject="+encodeURIComponent("EVSAFE website request")+"&body="+encodeURIComponent(body.join("\n"));
+  });
+});
+</script>
+<a class="fab" href="https://m.me/EVSafeEngineeringServices" target="_blank" rel="noopener">Message us on Messenger</a>
+</body>
+</html>
